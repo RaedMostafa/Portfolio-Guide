@@ -1,25 +1,15 @@
-# 📁 Your Name's Portfolio
+# 📁 Raed's Portfolio
 
 Welcome to my data portfolio! Here, I document a summary of my projects in the data field.
 
 ## 📑 Table of Contents
 
-- [Data Engineering](#data-engineering)
 - [SQL](#sql)
 - [Python](#python)
-- [Tableau](#tableau)
-- [Guides](#guides)
+- [Power BI](#powerbi)
 
 ---
 
-## Data Engineering
-
-| Project Link | Completion Date | Tools | Project Description |
-|:---:|:---:|:---:|---|
-| [🚕 Project Name](https://github.com/username/repo) | Month Year | Tool 1, Tool 2, Tool 3 | Description of what you built, how, and the result. |
-| [🐶 Project Name](https://github.com/username/repo) | Month Year | Tool 1, Tool 2 | Description. |
-
----
 
 ## SQL
 
@@ -44,7 +34,7 @@ Welcome to my data portfolio! Here, I document a summary of my projects in the d
 
 ---
 
-## Tableau
+## PowerBI
 
 | Project Link | Project Description | Dashboard Link |
 |:---:|---|:---:|
