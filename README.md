@@ -15,7 +15,7 @@ Welcome to my data portfolio! Here, I document a summary of my projects in the d
 
 | Project Link | Area of Analysis | Project Description |
 |:---:|:---:|---|
-| [🧩 Project Name](https://github.com/username/repo) | e.g. Data analysis, data cleaning | Description. |
+| [🧩 Credit Card Fraud analysis](https://github.com/username/repo) | e.g. Data analysis, data cleaning | Description. |
 | [🏥 Project Name](https://github.com/username/repo) | e.g. Health analysis | Description. |
 | [🦠 Project Name](https://github.com/username/repo) | e.g. Data cleaning, data analysis | Description. |
 
