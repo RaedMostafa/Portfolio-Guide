@@ -1,42 +1,61 @@
+# 📁 Your Name's Portfolio
 
-# Hi, I'm Ra'ed Mostafa 👋
+Welcome to my data portfolio! Here, I document a summary of my projects in the data field.
 
-### Accounting & Finance Professional | Aspiring Data Analyst
+## 📑 Table of Contents
 
-I'm an accounting and audit professional with experience in external audit, financial reporting, and business analysis.
+- [Data Engineering](#data-engineering)
+- [SQL](#sql)
+- [Python](#python)
+- [Tableau](#tableau)
+- [Guides](#guides)
 
-Currently developing my expertise in data analytics, business intelligence, and data-driven decision-making.
+---
 
-### 🚀 Technical Skills
+## Data Engineering
 
-- SQL
-- Microsoft Power BI
-- Python
-- Excel
-- Data Visualization
-- Financial Analysis
-- IFRS & Financial Reporting
+| Project Link | Completion Date | Tools | Project Description |
+|:---:|:---:|:---:|---|
+| [🚕 Project Name](https://github.com/username/repo) | Month Year | Tool 1, Tool 2, Tool 3 | Description of what you built, how, and the result. |
+| [🐶 Project Name](https://github.com/username/repo) | Month Year | Tool 1, Tool 2 | Description. |
 
-### 📊 Featured Projects
+---
 
-**1. SQL Data Analysis Project**
-- Data cleaning and transformation
-- Complex SQL queries
-- Business insights and reporting
+## SQL
 
-**2. Power BI Dashboard**
-- Data modeling
-- DAX measures
-- Interactive visualizations
+| Project Link | Area of Analysis | Project Description |
+|:---:|:---:|---|
+| [🧩 Project Name](https://github.com/username/repo) | e.g. Data analysis, data cleaning | Description. |
+| [🏥 Project Name](https://github.com/username/repo) | e.g. Health analysis | Description. |
+| [🦠 Project Name](https://github.com/username/repo) | e.g. Data cleaning, data analysis | Description. |
 
-### 📚 Currently Learning
+---
 
-- Advanced SQL
-- Python for Data Analysis
-- Data Engineering
-- Business Intelligence
+## Python
 
-### 📫 Connect With Me
+| Project Link | Area | Project Description | Libraries |
+|:---:|:---:|---|:---:|
+| [📘 Project Name](https://github.com/username/repo) | Programming | Description. | - |
+| [🎬 Project Name](https://github.com/username/repo) | Data wrangling & EDA | Description. | pandas, matplotlib |
+| [⛽ Project Name](https://github.com/username/repo) | EDA | Description. | pandas, matplotlib |
+| [🍷 Project Name](https://github.com/username/repo) | Data wrangling & EDA | Description. | pandas, matplotlib |
+| [🌡️ Project Name](https://github.com/username/repo) | Time-series analysis | Description. | pandas, matplotlib |
+| [🛒 Project Name](https://github.com/username/repo) | EDA | Description. | pandas, matplotlib, seaborn |
 
-- LinkedIn: https://www.linkedin.com/in/ra-ed-mostafa-489a8b186/
-- Email: ramostafaa@gmail.com
+---
+
+## Tableau
+
+| Project Link | Project Description | Dashboard Link |
+|:---:|---|:---:|
+| [🦄 Project Name](https://github.com/username/repo) | Description. | [Dashboard](https://public.tableau.com/your-link) |
+| [🦠 Project Name](https://github.com/username/repo) | Description. | [Dashboard](https://public.tableau.com/your-link) |
+
+---
+
+## Guides
+
+### 📚 SQL Resources
+
+- [Resource name](https://link.com)
+- [Resource name](https://link.com)
