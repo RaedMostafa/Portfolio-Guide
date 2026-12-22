@@ -21,29 +21,12 @@ Welcome to my data portfolio! Here, I document a summary of my projects in the d
 
 ## Python
 
-| Project Link | Area | Project Description | Libraries |
-|:---:|:---:|---|:---:|
-| [📘 Project Name](https://github.com/username/repo) | Programming | Description. | - |
-| [🎬 Project Name](https://github.com/username/repo) | Data wrangling & EDA | Description. | pandas, matplotlib |
-| [⛽ Project Name](https://github.com/username/repo) | EDA | Description. | pandas, matplotlib |
-| [🍷 Project Name](https://github.com/username/repo) | Data wrangling & EDA | Description. | pandas, matplotlib |
-| [🌡️ Project Name](https://github.com/username/repo) | Time-series analysis | Description. | pandas, matplotlib |
-| [🛒 Project Name](https://github.com/username/repo) | EDA | Description. | pandas, matplotlib, seaborn |
+To be published soon.
 
 ---
 
 ## PowerBI
 
-| Project Link | Project Description | Dashboard Link |
-|:---:|---|:---:|
-| [🦄 Project Name](https://github.com/username/repo) | Description. | [Dashboard](https://public.tableau.com/your-link) |
-| [🦠 Project Name](https://github.com/username/repo) | Description. | [Dashboard](https://public.tableau.com/your-link) |
-
+To be published soon.
 ---
 
-## Guides
-
-### 📚 SQL Resources
-
-- [Resource name](https://link.com)
-- [Resource name](https://link.com)
