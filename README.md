@@ -15,7 +15,7 @@ Welcome to my data portfolio! Here, I document a summary of my projects in the d
 
 | Project Link | Area of Analysis | Project Description |
 |:---:|:---:|---|
-|[ [💳 Credit Card Fraud analysis][(https://github.com/username/repo)](https://github.com/RaedMostafa/Credit-Card-Fraud-Analysis)](https://github.com/RaedMostafa/Credit-Card-Fraud-Analysis) | e.g. Data analysis, data cleaning | Description. |
+|[ [💳 Credit Card Fraud analysis]( | e.g. Data analysis, data cleaning | Description. |
 
 ---
 
